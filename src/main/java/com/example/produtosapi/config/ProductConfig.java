@@ -11,7 +11,8 @@
  */
 
 // O '@Autowired' é uma anotação do Spring que é usada para injetar dependências em um bean.
-// Neste caso, o ProductService é injetado em ProductController.
+// O '@Qualifier' é usado para especificar qual bean deve ser injetado quando há mais de um bean do mesmo tipo.
+// O '@Primary' é usado para indicar que um bean é o primário quando há mais de um bean do mesmo tipo.
 
 // @Configuration // Esta anotação indica que esta classe é uma configuração do Spring.
 // public class ProductConfig {
